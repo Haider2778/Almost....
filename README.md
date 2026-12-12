@@ -6,7 +6,8 @@
 
 *almost...* is an independently developed 2D psychological rage platformer built using Unity and C#.
 
-The game's appeal is intended to come from the contrast between innocent, minimalist visuals and unexpectedly deceptive, frustrating and funny gameplay. Rather than relying on difficult jumps. My game aims to manipulate player expectations through surprising level mechanics, misleading situations and deliberate trolling.
+The game's appeal is intended to come from the contrast between innocent, minimalist visuals and unexpectedly deceptive, frustrating and funny gameplay.
+Rather than relying on difficult jumps. My game aims to manipulate player expectations through surprising level mechanics, misleading situations and deliberate trolling.
 
 The project began in October 2026 and is being developed independently by me as a personal passion project.
 
@@ -39,10 +40,13 @@ The long-term goal is to release *almost...* on platforms such as Steam.
 ## Development & AI Usage
 
 I'm independently developing *almost...*, handling the programming, game design, UI development and overall project management.
-
 I make minimal use of generative AI for code generation, primarily developing and implementing the game's systems myself.
-
 All visual assets, interfaces and menus created so far have been designed without any generative AI.
+
+## Repository Information
+
+This public repository serves as a showcase for *almost...*, providing information about the project and its ongoing development.
+The full Unity project, including its source code and assets, is maintained in a separate private repository to protect the game's original work during development.
 
 ---
 
